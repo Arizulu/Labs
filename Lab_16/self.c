@@ -32,5 +32,5 @@ int main() {
 
     int own = 4;
     printf("Key %d: count = %d, first index = %d\n", own, count_key(arr, n, own), first_key(arr, n, own));
-    return 0;
+    
 }
